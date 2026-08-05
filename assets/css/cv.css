@@ -268,7 +268,8 @@ main,
   color: var(--gold);
 }
 
-.print-profile {
+.print-profile,
+.print-degree {
   display: none;
 }
 

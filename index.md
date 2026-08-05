@@ -8,14 +8,12 @@ lang: en
 <section class="hero" id="top" aria-labelledby="profile-name">
   <div class="hero__content">
     <p class="eyebrow"><span aria-hidden="true"></span> Academic curriculum vitae</p>
-    <h1 class="display-name" id="profile-name">Joonsu Ryu</h1>
+    <h1 class="display-name" id="profile-name">Joonsu Ryu<span class="print-degree">, Ph.D.</span></h1>
     <p class="role-line">Assistant Professor <span aria-hidden="true">&#183;</span> Computer Engineering</p>
     <div class="print-profile">
-      <p>Assistant Professor (tenure-track)</p>
-      <p>Division of Computer Engineering</p>
-      <p>Korea Cyber University</p>
+      <p>Assistant Professor</p>
+      <p>Division of Computer Engineering, Korea Cyber University</p>
       <p><a href="mailto:jsryu26@koreacu.ac.kr">jsryu26@koreacu.ac.kr</a></p>
-      <p><a href="https://duvelix.github.io/">https://duvelix.github.io/</a></p>
     </div>
 
     <div class="biography" id="biography">
