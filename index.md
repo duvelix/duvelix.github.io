@@ -145,7 +145,7 @@ lang: en
         <span class="institution-mark institution-mark--logo institution-mark--sogang" aria-hidden="true">
           <img class="institution-logo" src="{{ '/assets/images/logos/sogang-university-emblem.png' | relative_url }}" alt="" width="316" height="316" loading="lazy">
         </span>
-        <time>2015.03<br>&#8212; 2026.02</time>
+        <time><span class="education-date-screen">2015.03<br>&#8212; 2026.02</span><span class="print-education-date">2015.03 &#8212; 2026.02</span></time>
       </div>
       <div class="timeline-card">
         <p class="entry-type">Doctor of Philosophy</p>
@@ -173,7 +173,7 @@ lang: en
         <span class="institution-mark institution-mark--logo institution-mark--sogang" aria-hidden="true">
           <img class="institution-logo" src="{{ '/assets/images/logos/sogang-university-emblem.png' | relative_url }}" alt="" width="316" height="316" loading="lazy">
         </span>
-        <time>2010.03<br>&#8212; 2015.02</time>
+        <time><span class="education-date-screen">2010.03<br>&#8212; 2015.02</span><span class="print-education-date">2010.03 &#8212; 2015.02</span></time>
       </div>
       <div class="timeline-card">
         <p class="entry-type">Bachelor of Science</p>
@@ -415,21 +415,21 @@ lang: en
   </div>
 
   <div class="subsection-heading subsection-heading--spaced">
-    <h3>Teaching leadership &amp; mentoring</h3>
+    <h3>Teaching assistant &amp; mentoring</h3>
     <span>2015 &#8212; 2023</span>
   </div>
   <div class="experience-list">
     <article>
       <div class="experience-date"><time>2022.03 &#8212; 2023.08</time><span>Sogang University</span></div>
-      <div><p class="entry-type">Head Teaching Assistant</p><h4>Dept. of Computer Science &amp; Engineering</h4><p>Led and managed a team of teaching assistants, coordinated grading, and oversaw student support.</p></div>
+      <div><p class="entry-type">Head Teaching Assistant<span class="print-role-institution">, Sogang University</span></p><h4>Dept. of Computer Science &amp; Engineering</h4><p>Led and managed a team of teaching assistants, coordinated grading, and oversaw student support.</p></div>
     </article>
     <article>
       <div class="experience-date"><time>2022.10 &#8212; 2022.11</time><span>Soongmoon High School</span></div>
-      <div><p class="entry-type">AI Program Mentor</p><h4>Student research mentoring</h4><p>Mentored high-school students participating in an AI program and guided them in developing research plans based on their submitted project proposals.</p></div>
+      <div><p class="entry-type">AI Program Mentor<span class="print-role-institution">, Soongmoon High School</span></p><h4>Student research mentoring</h4><p>Mentored high-school students participating in an AI program and guided them in developing research plans based on their submitted project proposals.</p></div>
     </article>
     <article>
       <div class="experience-date"><time>2015.03 &#8212; 2019.02</time><span>Sogang University</span></div>
-      <div><p class="entry-type">Teaching Assistant</p><h4>Dept. of Computer Science &amp; Engineering</h4><p>Assisted with grading assignments and exams and held office hours to answer student questions in C Programming, Data Structures, Design and Analysis of Algorithms, Computer Networks, and related courses.</p></div>
+      <div><p class="entry-type">Teaching Assistant<span class="print-role-institution">, Sogang University</span></p><h4>Dept. of Computer Science &amp; Engineering</h4><p>Assisted with grading assignments and exams and held office hours to answer student questions in C Programming, Data Structures, Design and Analysis of Algorithms, Computer Networks, and related courses.</p></div>
     </article>
   </div>
 </section>

@@ -392,6 +392,14 @@ dd {
   white-space: nowrap;
 }
 
+.education-date-screen {
+  display: none;
+}
+
+.print-education-date {
+  display: inline;
+}
+
 .timeline-card {
   grid-column: 1;
   grid-row: 1;
@@ -702,8 +710,7 @@ dd {
   grid-row: 1;
 }
 
-.experience-date time,
-.experience-date span {
+.experience-date time {
   display: block;
   color: var(--print-muted);
   font-family: var(--print-serif);
@@ -712,6 +719,10 @@ dd {
   letter-spacing: 0;
   line-height: 1.2;
   text-transform: none;
+}
+
+.experience-date span {
+  display: none;
 }
 
 .experience-list .entry-type {
@@ -723,6 +734,10 @@ dd {
   letter-spacing: 0;
   line-height: 1.15;
   text-transform: none;
+}
+
+.print-role-institution {
+  display: inline;
 }
 
 .experience-list h4 {
