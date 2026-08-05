@@ -777,6 +777,17 @@ dd {
   line-height: 1.2;
 }
 
+.honor-year-screen,
+.honor-date-detail {
+  display: none;
+}
+
+.print-honor-date {
+  display: inline;
+  color: inherit;
+  font: inherit;
+}
+
 .honor-card .entry-type {
   display: none;
 }

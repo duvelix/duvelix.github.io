@@ -271,6 +271,7 @@ main,
 .print-profile,
 .print-degree,
 .print-appointment-date,
+.print-honor-date,
 .publication-citation {
   display: none;
 }

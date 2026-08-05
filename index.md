@@ -126,7 +126,7 @@ lang: en
       <span>Appointment</span>
       <strong>Sep.<br>2026</strong>
       <p>Effective September 2026</p>
-      <span class="print-appointment-date">2026.09 - Present</span>
+      <span class="print-appointment-date">2026.09 &#8212; Present</span>
     </div>
   </article>
 </section>
@@ -444,13 +444,13 @@ lang: en
 
   <div class="honors-grid">
     <article class="honor-card">
-      <span class="honor-year">2022</span>
-      <div><p class="entry-type">Paper distinction</p><h3>LG Electronics Paper Award for Outstanding Research</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE) &#183; June 2022</p></div>
+      <span class="honor-year"><span class="honor-year-screen">2022</span><time class="print-honor-date" datetime="2022-06">2022.06</time></span>
+      <div><p class="entry-type">Paper distinction</p><h3>LG Electronics Paper Award for Outstanding Research</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE)<span class="honor-date-detail"> &#183; June 2022</span></p></div>
       <span class="honor-mark" aria-hidden="true">&#10022;</span>
     </article>
     <article class="honor-card">
-      <span class="honor-year">2018</span>
-      <div><p class="entry-type">Paper distinction</p><h3>Outstanding Paper Award</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE) &#183; June 2018</p></div>
+      <span class="honor-year"><span class="honor-year-screen">2018</span><time class="print-honor-date" datetime="2018-06">2018.06</time></span>
+      <div><p class="entry-type">Paper distinction</p><h3>Outstanding Paper Award</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE)<span class="honor-date-detail"> &#183; June 2018</span></p></div>
       <span class="honor-mark" aria-hidden="true">&#10022;</span>
     </article>
   </div>
