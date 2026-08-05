@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#862633">
+    <meta name="color-scheme" content="light">
+    <title>{{ page.title | default: site.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+    <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="icon" type="image/png" sizes="442x442" href="{{ '/assets/images/logos/Symbol_Main_Type.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/assets/images/logos/Symbol_Main_Type.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/cv.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/clean.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/print.css' | relative_url }}" media="print">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="topbar" aria-label="Primary navigation">
+      <div class="topbar__inner">
+        <a class="brand" href="#top" aria-label="Joonsu Ryu, back to top">
+          <span class="brand__mark" aria-hidden="true">JR</span>
+          <span>Academic CV</span>
+        </a>
+        <nav aria-label="CV sections">
+          <a href="#appointments">Appointment</a>
+          <a href="#education">Education</a>
+          <a href="#publications">Publications</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#honors">Honors</a>
+        </nav>
+        <button class="print-button" type="button" onclick="window.print()" aria-label="Print this CV or save it as a PDF">
+          <span aria-hidden="true">&#8595;</span> Print / PDF
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <span class="brand__mark" aria-hidden="true">JR</span>
+        <p><strong>Joonsu Ryu</strong><br>Research &middot; Teaching &middot; Collaboration</p>
+      </div>
+      <p>&copy; {{ 'now' | date: '%Y' }} Joonsu Ryu</p>
+      <a href="#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+    </footer>
+  </body>
+</html>

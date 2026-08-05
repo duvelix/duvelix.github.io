@@ -1,0 +1,12 @@
+title: "Joonsu Ryu - Academic CV"
+description: "Academic profile, research, publications, and teaching experience of Joonsu Ryu."
+url: "https://duvelix.github.io"
+baseurl: ""
+markdown: kramdown
+encoding: utf-8
+timezone: Asia/Seoul
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
