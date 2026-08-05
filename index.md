@@ -126,6 +126,7 @@ lang: en
       <span>Appointment</span>
       <strong>Sep.<br>2026</strong>
       <p>Effective September 2026</p>
+      <span class="print-appointment-date">2026.09 - Present</span>
     </div>
   </article>
 </section>
@@ -207,6 +208,7 @@ lang: en
           <h4>Mitigating Jamming Attacks in Underwater Sensor Networks Using an M-Qubed-Based Opportunistic Routing Protocol</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Mitigating Jamming Attacks in Underwater Sensor Networks Using an M-Qubed-Based Opportunistic Routing Protocol&rdquo;, <em>ETRI Journal</em>, vol. 47, no. 3, pp. 559-571, 2025.</p>
         <a class="publication-link" href="https://onlinelibrary.wiley.com/doi/full/10.4218/etrij.2023-0526" target="_blank" rel="noopener noreferrer" aria-label="View ETRI Journal article">Read paper <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -217,6 +219,7 @@ lang: en
           <h4>Trust System- and Multiple Verification Technique-based Method for Detecting Wormhole Attacks in MANETs</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Trust System- and Multiple Verification Technique-based Method for Detecting Wormhole Attacks in MANETs&rdquo;, <em>IEEE Access</em>, vol. 12, pp. 16266-16275, 2024.</p>
         <a class="publication-link" href="https://ieeexplore.ieee.org/document/10403892" target="_blank" rel="noopener noreferrer" aria-label="View IEEE Access article on wormhole attacks">Read paper <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -227,6 +230,7 @@ lang: en
           <h4>Reputation-Based Opportunistic Routing Protocol Using Q-Learning for MANET Attacked by Malicious Nodes</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Reputation-Based Opportunistic Routing Protocol Using Q-Learning for MANET Attacked by Malicious Nodes&rdquo;, <em>IEEE Access</em>, vol. 11, pp. 47701-47711, 2023.</p>
         <a class="publication-link" href="https://ieeexplore.ieee.org/document/10038554" target="_blank" rel="noopener noreferrer" aria-label="View IEEE Access article on Q-learning routing">Read paper <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -244,6 +248,7 @@ lang: en
           <h4>Detection of Wormhole Attacks in Mobile Ad-hoc Network Using Multi-Validation Techniques</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Detection of Wormhole Attacks in Mobile Ad-hoc Network Using Multi-Validation Techniques&rdquo;, <em>IEIE Conference</em>, pp. 2038-2041, June 2023 (in Korean).</p>
         <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11522580" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -254,6 +259,7 @@ lang: en
           <h4>Energy Level based D2D Routing Algorithm By using the Reinforcement Learning Approach</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Energy Level based D2D Routing Algorithm By using the Reinforcement Learning Approach&rdquo;, <em>IEIE Conference</em>, pp. 744-746, June 2022 (in Korean).</p>
         <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11132455" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -264,6 +270,7 @@ lang: en
           <h4>Multi-hop Routing Method based on Reinforcement Learning for Efficient Data Offloading</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Multi-hop Routing Method based on Reinforcement Learning for Efficient Data Offloading&rdquo;, <em>IEIE Conference</em>, pp. 687-689, August 2020 (in Korean).</p>
         <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10447955" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -274,6 +281,7 @@ lang: en
           <h4>Finding the Influential Node set Using Reinforcement Learning in Social Networks</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Finding the Influential Node set Using Reinforcement Learning in Social Networks&rdquo;, <em>IEIE Conference</em>, pp. 1064-1065, June 2018 (in Korean).</p>
         <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07515957" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
@@ -284,6 +292,7 @@ lang: en
           <h4>A Study on the Influential Maximization Problem on Real-Time Dynamic Social Networks</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;A Study on the Influential Maximization Problem on Real-Time Dynamic Social Networks&rdquo;, <em>KIISE Conference</em>, pp. 1200-1202, December 2017 (in Korean).</p>
         <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322440" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>

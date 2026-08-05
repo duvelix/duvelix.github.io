@@ -323,7 +323,7 @@ dd {
 }
 
 .faculty-appointment__date strong {
-  display: block;
+  display: none;
   margin: 0;
   color: var(--print-ink);
   font-family: var(--print-serif);
@@ -332,6 +332,19 @@ dd {
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.1;
+}
+
+.faculty-appointment__date > .print-appointment-date {
+  display: block;
+  margin: 0;
+  color: var(--print-ink);
+  font-family: var(--print-serif);
+  font-size: 8pt;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-transform: none;
 }
 
 .faculty-appointment__date strong br,
@@ -482,6 +495,29 @@ dd {
   padding: 2pt 0 2pt 13pt;
   align-items: start;
   gap: 0;
+}
+
+.publication__main {
+  display: none;
+}
+
+.publication-citation {
+  display: block;
+  margin: 0;
+  color: var(--print-ink);
+  font-family: var(--print-serif);
+  font-size: 7.7pt;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+.publication-citation strong {
+  font-weight: 700;
+}
+
+.publication-citation em {
+  font-style: italic;
 }
 
 .publication h4,
