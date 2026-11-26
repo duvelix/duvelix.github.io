@@ -1,4 +1,6 @@
-# Joonsu Ryu Academic CV
+# NEOS LAB
+
+Network Engineering, Optimization and Security Lab at Korea Cyber University.
 
 ## Local preview
 
@@ -14,7 +16,11 @@ Start the local Jekyll server:
 bundle exec jekyll serve
 ```
 
-Open <http://127.0.0.1:4000> in a browser.
+Open <http://127.0.0.1:4000> in a browser. The lab site is split into separate
+routes for Home (`/`), People (`/people/`), Research (`/research/`),
+Publications (`/publications/`), Lectures (`/lectures/`), and Contact
+(`/contact/`). The preserved printable academic CV remains available at
+`/cv/`.
 
 For automatic browser refresh while editing, use:
 
