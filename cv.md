@@ -15,6 +15,7 @@ lang: en
       <p>Assistant Professor</p>
       <p>Division of Computer Engineering, Korea Cyber University</p>
       <p><a href="mailto:jsryu26@koreacu.ac.kr">jsryu26@koreacu.ac.kr</a></p>
+      <p>Room 214, Hwajeong Hall, 106 Bukchon-ro, Jongno-gu, Seoul</p>
     </div>
 
     <div class="biography" id="biography">
@@ -91,11 +92,9 @@ lang: en
     <h2 id="research-title">Building networks that remain intelligent under attack.</h2>
   </div>
   <div class="focus-list" aria-label="Research interests">
-    <span>Secure &amp; Intelligent Routing</span>
-    <span>Wireless Network Security</span>
-    <span>Reinforcement Learning</span>
-    <span>Game Theory</span>
-    <span>Trust &amp; Reputation Systems</span>
+    <span>Secure Wireless Routing</span>
+    <span>Learning-driven Networking</span>
+    <span>Trust &amp; Decentralized Systems</span>
   </div>
 </section>
 
@@ -186,6 +185,17 @@ lang: en
       </div>
     </article>
 
+    <article class="timeline-item pdf-only">
+      <div class="timeline-rail">
+        <time><span class="print-education-date">2007.03 &#8212; 2010.02</span></time>
+      </div>
+      <div class="timeline-card">
+        <p class="entry-type">High School Diploma</p>
+        <h3>Information &amp; Communication</h3>
+        <p class="institution">Sunrin Internet High School</p>
+      </div>
+    </article>
+
   </div>
 </section>
 
@@ -205,12 +215,12 @@ lang: en
     <li>
       <article class="publication">
         <div class="publication__main">
-          <p class="publication-meta"><span>ETRI Journal</span><time>2025</time><span>Vol. 47</span><span>no. 3</span><span>pp. 559&#8211;571</span></p>
-          <h4>Mitigating Jamming Attacks in Underwater Sensor Networks Using an M-Qubed-Based Opportunistic Routing Protocol</h4>
+          <p class="publication-meta"><span>IEEE Access</span><time>2023</time><span>Vol. 11</span><span>pp. 47701&#8211;47711</span></p>
+          <h4>Reputation-Based Opportunistic Routing Protocol Using Q-Learning for MANET Attacked by Malicious Nodes</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
-        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Mitigating Jamming Attacks in Underwater Sensor Networks Using an M-Qubed-Based Opportunistic Routing Protocol&rdquo;, <em>ETRI Journal</em>, vol. 47, no. 3, pp. 559-571, 2025.</p>
-        <a class="publication-link" href="https://onlinelibrary.wiley.com/doi/full/10.4218/etrij.2023-0526" target="_blank" rel="noopener noreferrer" aria-label="View ETRI Journal article">Read paper <span aria-hidden="true">&#8599;</span></a>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Reputation-Based Opportunistic Routing Protocol Using Q-Learning for MANET Attacked by Malicious Nodes&rdquo;, <em>IEEE Access</em>, vol. 11, pp. 47701-47711, 2023.</p>
+        <a class="publication-link" href="https://ieeexplore.ieee.org/document/10038554" target="_blank" rel="noopener noreferrer" aria-label="View IEEE Access article on Q-learning routing">Read paper <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
     <li>
@@ -227,12 +237,12 @@ lang: en
     <li>
       <article class="publication">
         <div class="publication__main">
-          <p class="publication-meta"><span>IEEE Access</span><time>2023</time><span>Vol. 11</span><span>pp. 47701&#8211;47711</span></p>
-          <h4>Reputation-Based Opportunistic Routing Protocol Using Q-Learning for MANET Attacked by Malicious Nodes</h4>
+          <p class="publication-meta"><span>ETRI Journal</span><time>2025</time><span>Vol. 47</span><span>no. 3</span><span>pp. 559&#8211;571</span></p>
+          <h4>Mitigating Jamming Attacks in Underwater Sensor Networks Using an M-Qubed-Based Opportunistic Routing Protocol</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
-        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Reputation-Based Opportunistic Routing Protocol Using Q-Learning for MANET Attacked by Malicious Nodes&rdquo;, <em>IEEE Access</em>, vol. 11, pp. 47701-47711, 2023.</p>
-        <a class="publication-link" href="https://ieeexplore.ieee.org/document/10038554" target="_blank" rel="noopener noreferrer" aria-label="View IEEE Access article on Q-learning routing">Read paper <span aria-hidden="true">&#8599;</span></a>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Mitigating Jamming Attacks in Underwater Sensor Networks Using an M-Qubed-Based Opportunistic Routing Protocol&rdquo;, <em>ETRI Journal</em>, vol. 47, no. 3, pp. 559-571, 2025.</p>
+        <a class="publication-link" href="https://onlinelibrary.wiley.com/doi/full/10.4218/etrij.2023-0526" target="_blank" rel="noopener noreferrer" aria-label="View ETRI Journal article">Read paper <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
   </ol>
@@ -245,34 +255,12 @@ lang: en
     <li>
       <article class="publication">
         <div class="publication__main">
-          <p class="publication-meta"><span>IEIE Conference</span><time>June 2023</time><span>pp. 2038&#8211;2041</span><span>Korean</span></p>
-          <h4>Detection of Wormhole Attacks in Mobile Ad-hoc Network Using Multi-Validation Techniques</h4>
+          <p class="publication-meta"><span>KIISE Conference</span><time>December 2017</time><span>pp. 1200&#8211;1202</span><span>Korean</span></p>
+          <h4>A Study on the Influential Maximization Problem on Real-Time Dynamic Social Networks</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
-        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Detection of Wormhole Attacks in Mobile Ad-hoc Network Using Multi-Validation Techniques&rdquo;, <em>IEIE Conference</em>, pp. 2038-2041, June 2023 (in Korean).</p>
-        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11522580" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
-      </article>
-    </li>
-    <li>
-      <article class="publication">
-        <div class="publication__main">
-          <p class="publication-meta"><span>IEIE Conference</span><time>June 2022</time><span>pp. 744&#8211;746</span><span>Korean</span></p>
-          <h4>Energy Level based D2D Routing Algorithm By using the Reinforcement Learning Approach</h4>
-          <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
-        </div>
-        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Energy Level based D2D Routing Algorithm By using the Reinforcement Learning Approach&rdquo;, <em>IEIE Conference</em>, pp. 744-746, June 2022 (in Korean).</p>
-        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11132455" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
-      </article>
-    </li>
-    <li>
-      <article class="publication">
-        <div class="publication__main">
-          <p class="publication-meta"><span>IEIE Conference</span><time>August 2020</time><span>pp. 687&#8211;689</span><span>Korean</span></p>
-          <h4>Multi-hop Routing Method based on Reinforcement Learning for Efficient Data Offloading</h4>
-          <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
-        </div>
-        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Multi-hop Routing Method based on Reinforcement Learning for Efficient Data Offloading&rdquo;, <em>IEIE Conference</em>, pp. 687-689, August 2020 (in Korean).</p>
-        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10447955" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;A Study on the Influential Maximization Problem on Real-Time Dynamic Social Networks&rdquo;, <em>KIISE Conference</em>, pp. 1200-1202, December 2017 (in Korean).</p>
+        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322440" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
     <li>
@@ -289,12 +277,34 @@ lang: en
     <li>
       <article class="publication">
         <div class="publication__main">
-          <p class="publication-meta"><span>KIISE Conference</span><time>December 2017</time><span>pp. 1200&#8211;1202</span><span>Korean</span></p>
-          <h4>A Study on the Influential Maximization Problem on Real-Time Dynamic Social Networks</h4>
+          <p class="publication-meta"><span>IEIE Conference</span><time>August 2020</time><span>pp. 687&#8211;689</span><span>Korean</span></p>
+          <h4>Multi-hop Routing Method based on Reinforcement Learning for Efficient Data Offloading</h4>
           <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
         </div>
-        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;A Study on the Influential Maximization Problem on Real-Time Dynamic Social Networks&rdquo;, <em>KIISE Conference</em>, pp. 1200-1202, December 2017 (in Korean).</p>
-        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07322440" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Multi-hop Routing Method based on Reinforcement Learning for Efficient Data Offloading&rdquo;, <em>IEIE Conference</em>, pp. 687-689, August 2020 (in Korean).</p>
+        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10447955" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
+      </article>
+    </li>
+    <li>
+      <article class="publication">
+        <div class="publication__main">
+          <p class="publication-meta"><span>IEIE Conference</span><time>June 2022</time><span>pp. 744&#8211;746</span><span>Korean</span></p>
+          <h4>Energy Level based D2D Routing Algorithm By using the Reinforcement Learning Approach</h4>
+          <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
+        </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Energy Level based D2D Routing Algorithm By using the Reinforcement Learning Approach&rdquo;, <em>IEIE Conference</em>, pp. 744-746, June 2022 (in Korean).</p>
+        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11132455" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
+      </article>
+    </li>
+    <li>
+      <article class="publication">
+        <div class="publication__main">
+          <p class="publication-meta"><span>IEIE Conference</span><time>June 2023</time><span>pp. 2038&#8211;2041</span><span>Korean</span></p>
+          <h4>Detection of Wormhole Attacks in Mobile Ad-hoc Network Using Multi-Validation Techniques</h4>
+          <p class="authors"><strong>Joonsu Ryu</strong> and Sungwook Kim</p>
+        </div>
+        <p class="publication-citation"><strong>Joonsu Ryu</strong> and Sungwook Kim, &ldquo;Detection of Wormhole Attacks in Mobile Ad-hoc Network Using Multi-Validation Techniques&rdquo;, <em>IEIE Conference</em>, pp. 2038-2041, June 2023 (in Korean).</p>
+        <a class="publication-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11522580" target="_blank" rel="noopener noreferrer">Details <span aria-hidden="true">&#8599;</span></a>
       </article>
     </li>
   </ol>
@@ -447,13 +457,13 @@ lang: en
 
   <div class="honors-grid">
     <article class="honor-card">
-      <span class="honor-year"><span class="honor-year-screen">2022</span><time class="print-honor-date" datetime="2022-06">2022.06</time></span>
-      <div><p class="entry-type">Paper distinction</p><h3>LG Electronics Paper Award for Outstanding Research</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE)<span class="honor-date-detail"> &#183; June 2022</span></p></div>
+      <span class="honor-year"><span class="honor-year-screen">2018</span><time class="print-honor-date" datetime="2018-06">2018.06</time></span>
+      <div><p class="entry-type">Paper distinction</p><h3>Outstanding Paper Award</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE)<span class="honor-date-detail"> &#183; June 2018</span></p></div>
       <span class="honor-mark" aria-hidden="true">&#10022;</span>
     </article>
     <article class="honor-card">
-      <span class="honor-year"><span class="honor-year-screen">2018</span><time class="print-honor-date" datetime="2018-06">2018.06</time></span>
-      <div><p class="entry-type">Paper distinction</p><h3>Outstanding Paper Award</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE)<span class="honor-date-detail"> &#183; June 2018</span></p></div>
+      <span class="honor-year"><span class="honor-year-screen">2022</span><time class="print-honor-date" datetime="2022-06">2022.06</time></span>
+      <div><p class="entry-type">Paper distinction</p><h3>LG Electronics Paper Award for Outstanding Research</h3><p>Conference of the Institute of Electronics and Information Engineers (IEIE)<span class="honor-date-detail"> &#183; June 2022</span></p></div>
       <span class="honor-mark" aria-hidden="true">&#10022;</span>
     </article>
   </div>

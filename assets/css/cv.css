@@ -278,6 +278,10 @@ main,
   display: none;
 }
 
+.pdf-only {
+  display: none !important;
+}
+
 .biography {
   display: grid;
   grid-template-columns: 108px 1fr;
