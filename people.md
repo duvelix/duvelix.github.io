@@ -66,9 +66,13 @@ lang: en
         <p class="section-kicker">Current members</p>
         <h2 id="students-title">Students.</h2>
       </header>
-      <div class="member-roster">
-        <p class="member-roster__empty">Student profiles will be added here.</p>
-      </div>
+      <article class="member-roster" aria-labelledby="jungmin-lee">
+        <div class="student-profile">
+          <h3 id="jungmin-lee">Jungmin Lee</h3>
+          <p class="student-profile__role">Master’s student</p>
+          <p><strong>Research interests</strong><br>Distributed energy systems, Mathematical optimization, Data-driven methods</p>
+        </div>
+      </article>
     </section>
 
     <section class="member-directory" aria-labelledby="alumni-title">
