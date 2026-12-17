@@ -44,19 +44,19 @@ lang: en
       <dl class="pi-card__facts">
         <div>
           <dt>Appointment</dt>
-          <dd>Assistant Professor<br><span>2026.09 — Present</span></dd>
+          <dd>Assistant Professor<br><span>Korea Cyber University</span></dd>
         </div>
         <div>
           <dt>Ph.D.</dt>
-          <dd>Computer Science &amp; Engineering<br><span>Sogang University, 2026</span></dd>
+          <dd>Computer Science &amp; Engineering<br><span>Sogang University</span></dd>
         </div>
         <div>
           <dt>B.S.</dt>
-          <dd>Mathematics<br><span>Double major in Computer Science &amp; Engineering · Sogang University, 2015</span></dd>
+          <dd>Mathematics<br><span>Double major in Computer Science &amp; Engineering<br>Sogang University</span></dd>
         </div>
         <div>
           <dt>High School</dt>
-          <dd>Information &amp; Communication<br><span>Sunrin Internet High School, 2010</span></dd>
+          <dd>Information &amp; Communication<br><span>Sunrin Internet High School</span></dd>
         </div>
       </dl>
     </article>
