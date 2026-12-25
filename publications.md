@@ -2,8 +2,8 @@
 layout: lab
 permalink: /publications/
 nav: publications
-title: "Publications | NEOS LAB"
-description: "Journal articles, conference papers, awards, and honors from NEOS LAB."
+title: "Wireless Networking Publications and Awards | NEOS LAB"
+description: "Browse journal articles and conference papers by Joonsu Ryu and Sungwook Kim on secure routing, Q-learning and attack detection in wireless networks."
 lang: en
 ---
 

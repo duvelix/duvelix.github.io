@@ -2,8 +2,8 @@
 layout: lab
 permalink: /
 nav: home
-title: "NEOS LAB | Korea Cyber University"
-description: "NEOS LAB (Network Engineering, Optimization and Security Lab) at Korea Cyber University."
+title: "NEOS LAB | Wireless Network Security at Korea Cyber University"
+description: "Joonsu Ryu (류준수) leads NEOS LAB at Korea Cyber University (고려사이버대학교). The lab studies secure wireless routing, network optimization and reinforcement learning."
 lang: en
 ---
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#6f1827">
     <meta name="color-scheme" content="light">
-    <title>{{ page.title | default: site.title }}</title>
+    <title>{{ page.title | default: site.title | escape }}</title>
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
@@ -14,6 +14,26 @@
     <meta property="og:site_name" content="{{ site.title | escape }}">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    {% if page.nav == 'home' %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "alternateName": "Network Engineering, Optimization and Security Lab",
+      "publisher": {
+        "@type": "ResearchOrganization",
+        "name": {{ site.title | jsonify }},
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Korea Cyber University",
+          "alternateName": "고려사이버대학교"
+        }
+      }
+    }
+    </script>
+    {% endif %}
     <link rel="icon" type="image/png" sizes="442x442" href="{{ '/assets/images/logos/Symbol_Main_Type.png' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/assets/images/logos/Symbol_Main_Type.png' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}">

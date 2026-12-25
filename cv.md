@@ -1,8 +1,8 @@
 ---
 layout: cv
 permalink: /cv/
-title: "Joonsu Ryu - Academic CV"
-description: "Academic profile, research, publications, and teaching experience of Joonsu Ryu."
+title: "Joonsu Ryu (류준수) | Academic CV | Korea Cyber University"
+description: "Academic CV of Joonsu Ryu, assistant professor of computer engineering at Korea Cyber University. Education, publications, teaching experience and awards."
 lang: en
 ---
 
@@ -22,7 +22,7 @@ lang: en
       <p class="micro-label">Biography</p>
       <div class="biography__text">
         <p>
-          Joonsu Ryu is an Assistant Professor (tenure-track) in the Division of Computer
+          Joonsu Ryu (<span lang="ko">류준수</span>) is an assistant professor (tenure-track) in the Division of Computer
           Engineering at Korea Cyber University. His research focuses on secure and
           intelligent wireless networking, including data-driven routing, reinforcement
           learning, game theory, and trust-based security for decentralized wireless
@@ -64,9 +64,9 @@ lang: en
     <p class="micro-label" id="contact-title">Connect</p>
     <p>Research conversations, teaching, and collaboration.</p>
   </div>
-  <a class="contact-card" href="https://duvelix.github.io/" aria-label="Visit personal website">
+  <a class="contact-card" href="{{ '/' | relative_url }}" aria-label="Visit NEOS LAB">
     <span>Website</span>
-    <strong>duvelix.github.io</strong>
+    <strong>neos.koreacu.ac.kr</strong>
     <i aria-hidden="true">&#8599;</i>
   </a>
   <a class="contact-card" href="https://github.com/duvelix" target="_blank" rel="noopener noreferrer" aria-label="Visit GitHub profile">

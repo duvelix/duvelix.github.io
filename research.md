@@ -2,8 +2,8 @@
 layout: lab
 permalink: /research/
 nav: research
-title: "Research | NEOS LAB"
-description: "Research areas of NEOS LAB in secure wireless routing, learning-driven networking, and decentralized systems."
+title: "Secure Wireless Routing and Network Optimization | NEOS LAB"
+description: "NEOS LAB studies how reinforcement learning, game theory and trust models can help wireless networks resist jamming, wormhole attacks and malicious nodes."
 lang: en
 ---
 

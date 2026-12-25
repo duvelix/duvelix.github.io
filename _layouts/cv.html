@@ -5,14 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#862633">
     <meta name="color-scheme" content="light">
-    <title>{{ page.title | default: site.title }}</title>
+    <title>{{ page.title | default: site.title | escape }}</title>
     <meta name="description" content="{{ page.description | default: site.description | escape }}">
-    <meta property="og:type" content="website">
+    <meta property="og:type" content="profile">
     <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
     <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": {{ page.url | absolute_url | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Joonsu Ryu",
+        "alternateName": "류준수",
+        "jobTitle": "Assistant Professor",
+        "image": {{ '/assets/images/profile.jpg' | absolute_url | jsonify }},
+        "worksFor": {
+          "@type": "CollegeOrUniversity",
+          "name": "Korea Cyber University",
+          "alternateName": "고려사이버대학교"
+        }
+      }
+    }
+    </script>
     <link rel="icon" type="image/png" sizes="442x442" href="{{ '/assets/images/logos/Symbol_Main_Type.png' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/assets/images/logos/Symbol_Main_Type.png' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/cv.css' | relative_url }}">

@@ -589,6 +589,12 @@ select {
   line-height: 1.8;
 }
 
+.profile-bio a {
+  color: var(--crimson);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .profile-links {
   display: flex;
   margin-top: 30px;

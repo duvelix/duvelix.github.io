@@ -2,8 +2,8 @@
 layout: lab
 permalink: /people/
 nav: people
-title: "People | NEOS LAB"
-description: "People at NEOS LAB, the Network Engineering, Optimization and Security Lab at Korea Cyber University."
+title: "Joonsu Ryu (류준수) and Lab Members | NEOS LAB"
+description: "Meet Professor Joonsu Ryu (류준수) and his students at Korea Cyber University (고려사이버대학교). Explore their research interests and academic backgrounds."
 lang: en
 ---
 
@@ -28,10 +28,11 @@ lang: en
         <h2>Joonsu Ryu</h2>
         <p class="profile-role">Assistant Professor<br>Division of Computer Engineering, Korea Cyber University</p>
         <p class="profile-bio">
-          Joonsu Ryu is an assistant professor (tenure-track) in the Division of Computer
-          Engineering at Korea Cyber University. His research focuses on secure and intelligent
-          wireless networking, including data-driven routing, reinforcement learning, game theory,
-          and trust-based security for decentralized wireless systems.
+          <a href="{{ '/cv/' | relative_url }}" aria-label="Joonsu Ryu, academic CV">Joonsu Ryu</a>
+          (<span lang="ko">류준수</span>) is an assistant professor (tenure-track) in the Division
+          of Computer Engineering at Korea Cyber University. His research focuses on secure and
+          intelligent wireless networking, including data-driven routing, reinforcement learning,
+          game theory, and trust-based security for decentralized wireless systems.
         </p>
         <div class="profile-links" aria-label="Joonsu Ryu profile links">
           <a href="mailto:jsryu26@koreacu.ac.kr">Email <span aria-hidden="true">&#8599;</span></a>

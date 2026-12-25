@@ -2,8 +2,8 @@
 layout: lab
 permalink: /lectures/
 nav: lectures
-title: "Lectures | NEOS LAB"
-description: "Current and previous computing lectures taught by Joonsu Ryu."
+title: "Computer Engineering Lectures by Joonsu Ryu | NEOS LAB"
+description: "Explore Joonsu Ryu’s courses at Korea Cyber University, including cloud security, mobile communications, computer algorithms and the Internet of Things."
 lang: en
 ---
 
@@ -14,7 +14,7 @@ lang: en
         <p class="section-kicker">Lectures</p>
         <h1 id="lectures-title">Teaching computing<br>with context.</h1>
       </div>
-      <p>Courses connect foundational computing with contemporary questions in networks, systems, and security.</p>
+      <p>Joonsu Ryu teaches computer engineering at Korea Cyber University, with courses in cloud security, mobile communications and algorithms.</p>
     </header>
 
     <section class="teaching-section" aria-labelledby="faculty-teaching-title">
