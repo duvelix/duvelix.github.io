@@ -36,7 +36,7 @@ lang: en
           </header>
           <p class="lab-teaching-card__date">2026.09 — Present</p>
           <ul class="semester-list">
-            <li><time>2027 Spring</time><span>Computer Algorithms; Computer Networks Lab</span></li>
+            <li><time>2027 Spring</time><span>Computer Algorithm; Network Lab</span></li>
             <li><time>2026 Winter</time><span>Cloud Security</span></li>
             <li><time>2026 Fall</time><span>Cloud Security; Introduction to Internet of Things; Mobile Communication Engineering</span></li>
           </ul>

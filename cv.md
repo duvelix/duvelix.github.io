@@ -1,6 +1,7 @@
 ---
 layout: cv
 permalink: /cv/
+sitemap: false
 title: "Joonsu Ryu (류준수) | Academic CV | Korea Cyber University"
 description: "Academic CV of Joonsu Ryu, assistant professor of computer engineering at Korea Cyber University. Education, publications, teaching experience and awards."
 lang: en

@@ -28,8 +28,7 @@ lang: en
         <h2>Joonsu Ryu</h2>
         <p class="profile-role">Assistant Professor<br>Division of Computer Engineering, Korea Cyber University</p>
         <p class="profile-bio">
-          <a href="{{ '/cv/' | relative_url }}" aria-label="Joonsu Ryu, academic CV">Joonsu Ryu</a>
-          (<span lang="ko">류준수</span>) is an assistant professor (tenure-track) in the Division
+          Dr. Joonsu Ryu is an assistant professor (tenure-track) in the Division
           of Computer Engineering at Korea Cyber University. His research focuses on secure and
           intelligent wireless networking, including data-driven routing, reinforcement learning,
           game theory, and trust-based security for decentralized wireless systems.
