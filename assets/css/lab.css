@@ -154,7 +154,6 @@ select {
   color: var(--muted);
   font-size: 0.62rem;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .site-nav {
@@ -1198,7 +1197,7 @@ select {
 }
 
 .lab-institution-mark--hansung img {
-  transform: scale(1.12);
+  transform: scale(1.6);
 }
 
 .lab-teaching-card__date {
@@ -1602,6 +1601,8 @@ select {
   color: rgba(255, 255, 255, 0.52);
   font-size: 0.68rem;
   line-height: 1.55;
+  word-break: keep-all;
+  text-wrap: balance;
 }
 
 .contact-map__link {

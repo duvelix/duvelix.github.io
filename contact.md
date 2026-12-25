@@ -21,7 +21,8 @@ lang: en
           <div>
             <span>Research office</span>
             <strong>Hwajeong Hall · Room 214</strong>
-            <small><bdi lang="ko">고려사이버대학교 화정관 214호</bdi> · 106 Bukchon-ro, Jongno-gu, Seoul</small>
+            <small lang="en">Korea Cyber University, 106 Bukchon-ro, Jongno-gu, Seoul</small>
+            <small lang="ko">서울특별시 종로구 북촌로 106 고려사이버대학교 화정관 214호</small>
           </div>
           <a class="contact-map__link" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EB%B6%81%EC%B4%8C%EB%A1%9C%20106%20%EA%B3%A0%EB%A0%A4%EC%82%AC%EC%9D%B4%EB%B2%84%EB%8C%80%ED%95%99%EA%B5%90%20%ED%99%94%EC%A0%95%EA%B4%80" target="_blank" rel="noopener noreferrer">Google Maps &#8599;</a>
         </div>
